@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Interactive Emoji Hearts</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+#emoji{
+    font-size:140px;
+    position:absolute;
+    cursor:pointer;
+    transition:transform 0.08s linear;
+    user-select:none;
+    filter:drop-shadow(0 0 25px hotpink);
+}
+
+.heart{
+    position:absolute;
+    pointer-events:none;
+    animation:float 2s linear forwards;
+}
+
+@keyframes float{
+
+0%{
+transform:translate(0,0) scale(1);
+opacity:1;
+}
+
+100%{
+transform:
+translate(
+calc((var(--x)-0.5)*350px),
+-300px)
+rotate(720deg)
+scale(0.2);
+
+opacity:0;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div id="emoji">🥰</div>
+
+<script>
+
+const emoji=document.getElementById("emoji");
+
+let centerX=window.innerWidth/2;
+let centerY=window.innerHeight/2;
+
+emoji.style.left=centerX+"px";
+emoji.style.top=centerY+"px";
+
+document.addEventListener("mousemove",(e)=>{
+
+let dx=(e.clientX-centerX)*0.05;
+let dy=(e.clientY-centerY)*0.05;
+
+emoji.style.transform=
+`translate(${dx}px,${dy}px) scale(1.05)`;
+
+createHeart(e.clientX,e.clientY);
+
+});
+
+function createHeart(x,y){
+
+let heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+let hearts=["❤️","💖","💕","💘","💗"];
+
+heart.innerHTML=
+hearts[Math.floor(Math.random()*hearts.length)];
+
+heart.style.left=x+"px";
+heart.style.top=y+"px";
+
+heart.style.fontSize=
+(20+Math.random()*30)+"px";
+
+heart.style.setProperty(
+"--x",
+Math.random()
+);
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},2000);
+
+}
+
+emoji.addEventListener("mouseenter",()=>{
+emoji.style.transform+=" scale(1.15)";
+});
+
+</script>
+
+</body>
+</html><viraj2 class="html">

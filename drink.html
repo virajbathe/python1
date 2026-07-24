@@ -1,0 +1,456 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BATHE'S NIRA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5fcff;
+color:#222;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+z-index:100;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#25a9e0;
+}
+
+nav a{
+margin:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#25a9e0;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:65px;
+line-height:75px;
+color:#25a9e0;
+}
+
+.hero-text p{
+margin:20px 0;
+color:#555;
+font-size:18px;
+max-width:500px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+background:#25a9e0;
+color:white;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+background:#1682b2;
+transform:scale(1.05);
+}
+
+.hero img{
+width:420px;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+
+}
+
+.section-title{
+text-align:center;
+font-size:45px;
+margin-top:80px;
+color:#25a9e0;
+}
+
+.products{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:60px 8%;
+}
+
+.card{
+
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-15px);
+box-shadow:0 20px 30px rgba(0,0,0,.15);
+
+}
+
+.card img{
+
+width:150px;
+
+}
+
+.card h2{
+
+margin:15px 0;
+color:#25a9e0;
+
+}
+
+.price{
+
+font-size:22px;
+font-weight:bold;
+margin:10px;
+
+}
+
+.about{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+flex-wrap:wrap;
+
+}
+
+.about img{
+
+width:420px;
+
+}
+
+.about-text{
+
+max-width:500px;
+
+}
+
+.about-text h2{
+
+font-size:45px;
+color:#25a9e0;
+margin-bottom:20px;
+
+}
+
+.stats{
+
+display:flex;
+justify-content:center;
+gap:80px;
+padding:60px;
+background:#dff5ff;
+flex-wrap:wrap;
+
+}
+
+.stat{
+
+text-align:center;
+
+}
+
+.stat h1{
+
+font-size:45px;
+color:#25a9e0;
+
+}
+
+.contact{
+
+padding:70px 8%;
+
+}
+
+.contact form{
+
+display:flex;
+flex-direction:column;
+gap:20px;
+
+}
+
+input,textarea{
+
+padding:15px;
+border-radius:10px;
+border:1px solid #ccc;
+
+}
+
+footer{
+
+background:white;
+padding:30px;
+text-align:center;
+margin-top:50px;
+box-shadow:0 -5px 10px rgba(0,0,0,.08);
+
+}
+
+@media(max-width:900px){
+
+.hero,
+.about{
+
+flex-direction:column;
+text-align:center;
+
+}
+
+.hero img,
+.about img{
+
+margin-top:40px;
+width:300px;
+
+}
+
+.hero-text h1{
+
+font-size:45px;
+line-height:55px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">BATHE'S</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Flavours</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Fresh NIRA<br>Natural Energy</h1>
+
+<p>
+Taste the freshness of natural Nira with delicious fruity flavours.
+Healthy, refreshing and perfect for every season.
+</p>
+
+<button>Order Now</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600" alt="Drink">
+
+</section>
+
+<h1 class="section-title">Our Flavours</h1>
+
+<section class="products">
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/590/590685.png">
+
+<h2>Blueberry Nira</h2>
+
+<p>Refreshing blueberry flavour with natural Nira.</p>
+
+<div class="price">₹70</div>
+
+<button>Buy</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/590/590685.png">
+
+<h2>Lemon Nira</h2>
+
+<p>Fresh lemon taste packed with natural goodness.</p>
+
+<div class="price">₹60</div>
+
+<button>Buy</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/590/590685.png">
+
+<h2>Mango Nira</h2>
+
+<p>Sweet tropical mango flavour everyone loves.</p>
+
+<div class="price">₹75</div>
+
+<button>Buy</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/590/590685.png">
+
+<h2>Classic Nira</h2>
+
+<p>Pure and authentic natural Nira.</p>
+
+<div class="price">₹50</div>
+
+<button>Buy</button>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=700">
+
+<div class="about-text">
+
+<h2>About BATHE'S</h2>
+
+<p>
+
+BATHE'S serves naturally refreshing Nira drinks made from fresh palm sap.
+Every bottle is prepared with quality ingredients to deliver a healthy,
+cool and delicious experience.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+
+<h1>20K+</h1>
+
+<p>Happy Customers</p>
+
+</div>
+
+<div class="stat">
+
+<h1>15+</h1>
+
+<p>Cafe Branches</p>
+
+</div>
+
+<div class="stat">
+
+<h1>4</h1>
+
+<p>Premium Flavours</p>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h1 class="section-title">Contact Us</h1>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h2>BATHE'S NIRA</h2>
+
+<p>Fresh • Natural • Healthy</p>
+
+<p>© 2026 BATHE'S. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
